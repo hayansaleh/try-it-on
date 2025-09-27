@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Sunglass Try-On",
+  "description": "An application that allows users to virtually try on different sunglasses and glasses. Upload a photo of yourself and a photo of the desired eyewear, and our AI will generate an image of you wearing them.",
+  "requestFramePermissions": []
+}
